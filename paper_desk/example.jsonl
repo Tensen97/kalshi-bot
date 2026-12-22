@@ -1,0 +1,3 @@
+{"type":"candidate","idea_id":"fixture-1","ticker":"KXEXAMPLE-1","side":"yes","timestamp":"2030-01-01T12:00:00+00:00","quote_timestamp":"2030-01-01T12:00:00+00:00","resolution":"2030-01-01T14:00:00+00:00","expiry":"2030-01-01T13:00:00+00:00","bid":30,"ask":31,"ask_depth":10,"limit":30,"count":2,"probability":"0.75","model_error_cents":"2","source":"synthetic replay fixture","settlement_rule":"synthetic fixture outcome","model":"synthetic test forecast","post_only":true,"base_rate":"synthetic","trade_plan":"paper test only"}
+{"type":"quote","timestamp":"2030-01-01T12:00:02+00:00","ticker":"KXEXAMPLE-1","side":"yes","bid":29,"ask":30,"ask_depth":10}
+{"type":"settle","timestamp":"2030-01-01T14:00:00+00:00","ticker":"KXEXAMPLE-1","winning_side":"yes"}
